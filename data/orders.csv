@@ -1,0 +1,5 @@
+order_id,customer_id,status,eta_days
+ORD-1001,C-101,delayed,3
+ORD-1002,C-102,in_transit,1
+ORD-1003,C-103,delivered,0
+ORD-1004,C-101,delayed,2

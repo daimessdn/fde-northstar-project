@@ -1,0 +1,4 @@
+ticket_id,order_id,issue,priority,status
+T-501,ORD-1001,late shipment,high,open
+T-502,ORD-1002,delivery update,low,open
+T-503,ORD-1004,missing tracking,medium,open
