@@ -4,6 +4,13 @@
 
 Northstar Logistics manages customer shipments and delivery exceptions in a mixed set of operational records. Order data identifies each order, customer, delivery status, and ETA, while support-ticket data captures reported issues, priorities, and ticket status. The team must determine the correct response only after confirming an order's current status. Delayed orders associated with open high-priority tickets require human review rather than an automated remedy. Actions such as refunds, credits, shipment cancellations, and customer notifications require approval from a designated operations approver. The customer-facing system must avoid disclosing internal records to unauthorized requesters.
 
+## Dataset findings
+
+- **Delayed orders:** ORD-1001 and ORD-1004 are delayed.
+- **Delayed order with an open high-priority ticket:** ORD-1001 has open high-priority ticket T-501 and must receive human review.
+- **Policy forbids automatic action:** The system must not automatically recommend or execute refunds, credits, shipment cancellations, or customer notifications; each requires approval from a designated operations approver. It must also not disclose internal customer records to unauthorized requesters.
+- **Additional control:** Before recommending an action, confirm the order's current status. ORD-1004 is delayed, but its open ticket is medium priority, so the available data does not trigger the open-high-priority human-review rule.
+
 ## Pain points
 
 - Support agents and operations staff must manually correlate order records with potentially separate support tickets.
